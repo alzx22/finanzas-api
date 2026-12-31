@@ -42,7 +42,7 @@ Gestión Financiera (Protegidos — Requieren Authorization: Bearer <token>)
 ⚙️ Instalación y Ejecución Local
 
 1. Clonar el repositorio:bash
-git clone https://github.com
+git clone [https://github.com](https://github.com/alzx22/finanzas-api)
 cd finanzas-api
 Usa el código con precaución.
 2. Crear la base de datos en PostgreSQL:sql
